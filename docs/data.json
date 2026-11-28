@@ -1226,11 +1226,16 @@
       "day": "2026-11-26",
       "temperature_deviation": -0.02,
       "temperature_trend_deviation": null
+    },
+    {
+      "day": "2026-11-28",
+      "temperature_deviation": 0.05,
+      "temperature_trend_deviation": 0.03
     }
   ],
   "meta": {
-    "start_date": "2024-11-27",
-    "end_date": "2026-11-28",
-    "fetched_at": "2026-11-27"
+    "start_date": "2024-11-28",
+    "end_date": "2026-11-29",
+    "fetched_at": "2026-11-28"
   }
 }
