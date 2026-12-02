@@ -1246,6 +1246,11 @@
       "day": "2026-12-01",
       "temperature_deviation": -0.2,
       "temperature_trend_deviation": -0.01
+    },
+    {
+      "day": "2026-12-02",
+      "temperature_deviation": -0.1,
+      "temperature_trend_deviation": -0.01
     }
   ],
   "meta": {
