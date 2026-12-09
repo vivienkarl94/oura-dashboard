@@ -1281,11 +1281,16 @@
       "day": "2026-12-08",
       "temperature_deviation": 0.25,
       "temperature_trend_deviation": 0.37
+    },
+    {
+      "day": "2026-12-09",
+      "temperature_deviation": 0.26,
+      "temperature_trend_deviation": 0.47
     }
   ],
   "meta": {
-    "start_date": "2024-12-08",
-    "end_date": "2026-12-09",
-    "fetched_at": "2026-12-08"
+    "start_date": "2024-12-09",
+    "end_date": "2026-12-10",
+    "fetched_at": "2026-12-09"
   }
 }
