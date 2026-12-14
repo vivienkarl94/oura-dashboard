@@ -199,6 +199,26 @@
       "end_day": null,
       "comment": null,
       "custom_name": null
+    },
+    {
+      "id": "dbe970bd-390b-459b-b1c7-b30cb2f0bdd8",
+      "tag_type_code": "tag_generic_period",
+      "start_time": "2026-12-13T00:00:00+01:00",
+      "end_time": null,
+      "start_day": "2026-12-13",
+      "end_day": null,
+      "comment": null,
+      "custom_name": null
+    },
+    {
+      "id": "736b3a3a-115b-4785-a0e6-83de976ff145",
+      "tag_type_code": "tag_generic_period",
+      "start_time": "2026-12-14T00:00:00+01:00",
+      "end_time": null,
+      "start_day": "2026-12-14",
+      "end_day": null,
+      "comment": null,
+      "custom_name": null
     }
   ],
   "temperature": [
@@ -1306,6 +1326,11 @@
       "day": "2026-12-13",
       "temperature_deviation": 0.13,
       "temperature_trend_deviation": 0.46
+    },
+    {
+      "day": "2026-12-14",
+      "temperature_deviation": -0.09,
+      "temperature_trend_deviation": 0.45
     }
   ],
   "meta": {
