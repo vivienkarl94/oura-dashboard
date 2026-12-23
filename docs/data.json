@@ -1366,11 +1366,16 @@
       "day": "2026-12-22",
       "temperature_deviation": -0.08,
       "temperature_trend_deviation": -0.04
+    },
+    {
+      "day": "2026-12-23",
+      "temperature_deviation": 0.07,
+      "temperature_trend_deviation": 0.16
     }
   ],
   "meta": {
-    "start_date": "2024-12-22",
-    "end_date": "2026-12-23",
-    "fetched_at": "2026-12-22"
+    "start_date": "2024-12-23",
+    "end_date": "2026-12-24",
+    "fetched_at": "2026-12-23"
   }
 }
