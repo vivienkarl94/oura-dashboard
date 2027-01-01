@@ -1401,11 +1401,16 @@
       "day": "2026-12-31",
       "temperature_deviation": -0.21,
       "temperature_trend_deviation": -0.03
+    },
+    {
+      "day": "2027-01-01",
+      "temperature_deviation": -0.11,
+      "temperature_trend_deviation": null
     }
   ],
   "meta": {
-    "start_date": "2024-12-31",
-    "end_date": "2027-01-01",
-    "fetched_at": "2026-12-31"
+    "start_date": "2025-01-01",
+    "end_date": "2027-01-02",
+    "fetched_at": "2027-01-01"
   }
 }
