@@ -1406,11 +1406,16 @@
       "day": "2027-01-01",
       "temperature_deviation": -0.11,
       "temperature_trend_deviation": null
+    },
+    {
+      "day": "2027-01-02",
+      "temperature_deviation": -0.14,
+      "temperature_trend_deviation": -0.06
     }
   ],
   "meta": {
-    "start_date": "2025-01-01",
-    "end_date": "2027-01-02",
-    "fetched_at": "2027-01-01"
+    "start_date": "2025-01-02",
+    "end_date": "2027-01-03",
+    "fetched_at": "2027-01-02"
   }
 }
